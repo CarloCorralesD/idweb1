@@ -1,3 +1,4 @@
 Hola como estas
-esta es mi primer version
-hasta pronto
+esta es mi primer version de mi archivo de texto
+hasta luego
+bye
